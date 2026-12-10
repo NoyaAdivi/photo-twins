@@ -7,17 +7,17 @@
 <p align="center"><a href="README.md"><img src="docs/readme/lang-en.svg" height="44" alt="Read in English"></a></p>
 
 <p align="center">
-  <a href="#quick-start"><img src="https://img.shields.io/badge/%D7%94%D7%AA%D7%97%D7%9C%D7%94_%D7%9E%D7%94%D7%99%D7%A8%D7%94-FFD5C9?style=for-the-badge&logo=rocket&logoColor=A8483A" alt="התחלה מהירה"></a>
-  <a href="#how-it-works"><img src="https://img.shields.io/badge/%D7%90%D7%99%D7%9A_%D7%96%D7%94_%D7%A2%D7%95%D7%91%D7%93-DAD5FF?style=for-the-badge&logo=databricks&logoColor=5548C8" alt="איך זה עובד"></a>
-  <a href="photo_twins.py"><img src="https://img.shields.io/badge/%D7%9C%D7%A7%D7%95%D7%93-D9F3E7?style=for-the-badge&logo=python&logoColor=1F7350" alt="לקוד"></a>
-  <a href="https://github.com/NoyaAdivi/sort-photos"><img src="https://img.shields.io/badge/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98_%D7%90%D7%97%3A_Sort_Photos-FBD5E0?style=for-the-badge&logo=github&logoColor=A03A5C" alt="פרויקט אח: Sort Photos"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/%D7%94%D7%AA%D7%97%D7%9C%D7%94_%D7%9E%D7%94%D7%99%D7%A8%D7%94-FFDDC9?style=for-the-badge&logo=rocket&logoColor=A8623A" alt="התחלה מהירה"></a>
+  <a href="#how-it-works"><img src="https://img.shields.io/badge/%D7%90%D7%99%D7%9A_%D7%96%D7%94_%D7%A2%D7%95%D7%91%D7%93-D5FFF8?style=for-the-badge&logo=databricks&logoColor=48C8B3" alt="איך זה עובד"></a>
+  <a href="photo_twins.py"><img src="https://img.shields.io/badge/%D7%9C%D7%A7%D7%95%D7%93-F3D9E2?style=for-the-badge&logo=python&logoColor=731F3B" alt="לקוד"></a>
+  <a href="https://github.com/NoyaAdivi/sort-photos"><img src="https://img.shields.io/badge/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98_%D7%90%D7%97%3A_Sort_Photos-FBE3D5?style=for-the-badge&logo=github&logoColor=A05F3A" alt="פרויקט אח: Sort Photos"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/NoyaAdivi/photo-twins/actions/workflows/tests.yml"><img src="https://github.com/NoyaAdivi/photo-twins/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/photo-twins?color=DAD5FF&labelColor=5548C8" alt="License"></a>
-  <a href="https://github.com/NoyaAdivi/photo-twins/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/photo-twins?color=FFD5C9&labelColor=A8483A" alt="Last commit"></a>
-  <a href="https://github.com/NoyaAdivi/photo-twins"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/photo-twins?color=D9F3E7&labelColor=1F7350" alt="Top language"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/photo-twins?color=D5FFF8&labelColor=48C8B3" alt="License"></a>
+  <a href="https://github.com/NoyaAdivi/photo-twins/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/photo-twins?color=FFDDC9&labelColor=A8623A" alt="Last commit"></a>
+  <a href="https://github.com/NoyaAdivi/photo-twins"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/photo-twins?color=F3D9E2&labelColor=731F3B" alt="Top language"></a>
 </p>
 
 <h3 align="center">אותה תמונה שמורה בחמש תיקיות? מוצאים כל תאומה ומשאירים את הטובה ביותר.</h3>
@@ -85,7 +85,7 @@ flowchart LR
 <p align="center"><a href="#quick-start"><img src="docs/readme/report-he.svg" width="100%" alt="הדוח"></a></p>
 
 <p align="center">
-  <a href="#quick-start"><img src="docs/readme/showcase-he.png" width="100%" alt="הדוח של Photo Twins: קבוצות של תמונות כפולות, והעותק שנשאר מסומן"></a>
+  <a href="#quick-start"><img src="docs/readme/showcase-he.png" width="100%" alt="Photo Twins מוצא תמונות כפולות, זהות ודומות"></a>
 </p>
 
 <details open>
@@ -110,11 +110,11 @@ Duplicates/          only with --move-to, the original sub-folder structure is k
 <p align="center"><a href="#quick-start"><img src="docs/readme/tech-stack-he.svg" width="100%" alt="טכנולוגיות"></a></p>
 
 <p align="center">
-  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-CFE6FA?style=for-the-badge&logo=python&logoColor=3F6D9F" alt="Python"></a>
-  <a href="https://python-pillow.org"><img src="https://img.shields.io/badge/Pillow-D9F3E7?style=for-the-badge&logo=python&logoColor=1F7350" alt="Pillow"></a>
-  <a href="https://github.com/bigcat88/pillow_heif"><img src="https://img.shields.io/badge/pillow--heif-FFD5C9?style=for-the-badge&logo=apple&logoColor=A8483A" alt="pillow-heif"></a>
-  <a href="https://docs.pytest.org"><img src="https://img.shields.io/badge/pytest-DAD5FF?style=for-the-badge&logo=pytest&logoColor=5548C8" alt="pytest"></a>
-  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-FBD5E0?style=for-the-badge&logo=githubactions&logoColor=A03A5C" alt="GitHub Actions"></a>
+  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-CFFAF3?style=for-the-badge&logo=python&logoColor=3F9F8F" alt="Python"></a>
+  <a href="https://python-pillow.org"><img src="https://img.shields.io/badge/Pillow-F3D9E2?style=for-the-badge&logo=python&logoColor=731F3B" alt="Pillow"></a>
+  <a href="https://github.com/bigcat88/pillow_heif"><img src="https://img.shields.io/badge/pillow--heif-FFDDC9?style=for-the-badge&logo=apple&logoColor=A8623A" alt="pillow-heif"></a>
+  <a href="https://docs.pytest.org"><img src="https://img.shields.io/badge/pytest-D5FFF8?style=for-the-badge&logo=pytest&logoColor=48C8B3" alt="pytest"></a>
+  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-FBE3D5?style=for-the-badge&logo=githubactions&logoColor=A05F3A" alt="GitHub Actions"></a>
 </p>
 
 <a name="quick-start"></a>
@@ -203,10 +203,10 @@ JPG, PNG, BMP, WEBP, TIFF, GIF ו־HEIC/HEIF (דרך `pillow-heif`). קבצים 
 <p align="center"><a href="https://www.linkedin.com/in/noya-adivi/"><img src="docs/readme/footer-he.svg" width="100%" alt="נבנה על ידי נויה אדיבי"></a></p>
 
 <p align="center">
-  <a href="https://github.com/NoyaAdivi/photo-twins"><img src="https://img.shields.io/badge/%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-FFD5C9?style=for-the-badge&logo=github&logoColor=A8483A" alt="לפרויקט"></a>
-  <a href="https://www.linkedin.com/in/noya-adivi/"><img src="https://img.shields.io/badge/LinkedIn-DAD5FF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzU1NDhDOCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn"></a>
-  <a href="https://noyaadivi.github.io/noya-website"><img src="https://img.shields.io/badge/%D7%AA%D7%99%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA-D9F3E7?style=for-the-badge&logo=githubpages&logoColor=1F7350" alt="תיק עבודות"></a>
-  <a href="https://github.com/NoyaAdivi"><img src="https://img.shields.io/badge/%D7%A2%D7%95%D7%93_%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%D7%99%D7%9D-FBD5E0?style=for-the-badge&logo=github&logoColor=A03A5C" alt="עוד פרויקטים"></a>
+  <a href="https://github.com/NoyaAdivi/photo-twins"><img src="https://img.shields.io/badge/%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-FFDDC9?style=for-the-badge&logo=github&logoColor=A8623A" alt="לפרויקט"></a>
+  <a href="https://www.linkedin.com/in/noya-adivi/"><img src="https://img.shields.io/badge/LinkedIn-D5FFF8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzU1NDhDOCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn"></a>
+  <a href="https://noyaadivi.github.io/noya-website"><img src="https://img.shields.io/badge/%D7%AA%D7%99%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA-F3D9E2?style=for-the-badge&logo=githubpages&logoColor=731F3B" alt="תיק עבודות"></a>
+  <a href="https://github.com/NoyaAdivi"><img src="https://img.shields.io/badge/%D7%A2%D7%95%D7%93_%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%D7%99%D7%9D-FBE3D5?style=for-the-badge&logo=github&logoColor=A05F3A" alt="עוד פרויקטים"></a>
 </p>
 
 </div>

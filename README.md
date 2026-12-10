@@ -5,17 +5,17 @@
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
 <p align="center">
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Quick_start-FFD5C9?style=for-the-badge&logo=rocket&logoColor=A8483A" alt="Quick start"></a>
-  <a href="#how-it-works"><img src="https://img.shields.io/badge/How_it_works-DAD5FF?style=for-the-badge&logo=databricks&logoColor=5548C8" alt="How it works"></a>
-  <a href="photo_twins.py"><img src="https://img.shields.io/badge/View_the_code-D9F3E7?style=for-the-badge&logo=python&logoColor=1F7350" alt="View the code"></a>
-  <a href="https://github.com/NoyaAdivi/sort-photos"><img src="https://img.shields.io/badge/Sister_project:_Sort_Photos-FBD5E0?style=for-the-badge&logo=github&logoColor=A03A5C" alt="Sister project: Sort Photos"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Quick_start-FFDDC9?style=for-the-badge&logo=rocket&logoColor=A8623A" alt="Quick start"></a>
+  <a href="#how-it-works"><img src="https://img.shields.io/badge/How_it_works-D5FFF8?style=for-the-badge&logo=databricks&logoColor=48C8B3" alt="How it works"></a>
+  <a href="photo_twins.py"><img src="https://img.shields.io/badge/View_the_code-F3D9E2?style=for-the-badge&logo=python&logoColor=731F3B" alt="View the code"></a>
+  <a href="https://github.com/NoyaAdivi/sort-photos"><img src="https://img.shields.io/badge/Sister_project:_Sort_Photos-FBE3D5?style=for-the-badge&logo=github&logoColor=A05F3A" alt="Sister project: Sort Photos"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/NoyaAdivi/photo-twins/actions/workflows/tests.yml"><img src="https://github.com/NoyaAdivi/photo-twins/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/photo-twins?color=DAD5FF&labelColor=5548C8" alt="License"></a>
-  <a href="https://github.com/NoyaAdivi/photo-twins/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/photo-twins?color=FFD5C9&labelColor=A8483A" alt="Last commit"></a>
-  <a href="https://github.com/NoyaAdivi/photo-twins"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/photo-twins?color=D9F3E7&labelColor=1F7350" alt="Top language"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/photo-twins?color=D5FFF8&labelColor=48C8B3" alt="License"></a>
+  <a href="https://github.com/NoyaAdivi/photo-twins/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/photo-twins?color=FFDDC9&labelColor=A8623A" alt="Last commit"></a>
+  <a href="https://github.com/NoyaAdivi/photo-twins"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/photo-twins?color=F3D9E2&labelColor=731F3B" alt="Top language"></a>
 </p>
 
 <h3 align="center">The same photo, saved in five folders? Find every twin and keep the best one.</h3>
@@ -83,7 +83,7 @@ Comparing every pair would take *n²* steps (800 million for 40,000 photos). A *
 <p align="center"><a href="#quick-start"><img src="docs/readme/report-en.svg" width="100%" alt="The report"></a></p>
 
 <p align="center">
-  <a href="#quick-start"><img src="docs/readme/showcase.png" width="100%" alt="The Photo Twins report: groups of duplicate photos with the copy to keep highlighted"></a>
+  <a href="#quick-start"><img src="docs/readme/showcase.png" width="100%" alt="Photo Twins finds exact and similar duplicate photos"></a>
 </p>
 
 <details open>
@@ -103,11 +103,11 @@ Duplicates/          only with --move-to, the original sub-folder structure is k
 <p align="center"><a href="#quick-start"><img src="docs/readme/tech-stack-en.svg" width="100%" alt="Tech stack"></a></p>
 
 <p align="center">
-  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-CFE6FA?style=for-the-badge&logo=python&logoColor=3F6D9F" alt="Python"></a>
-  <a href="https://python-pillow.org"><img src="https://img.shields.io/badge/Pillow-D9F3E7?style=for-the-badge&logo=python&logoColor=1F7350" alt="Pillow"></a>
-  <a href="https://github.com/bigcat88/pillow_heif"><img src="https://img.shields.io/badge/pillow--heif-FFD5C9?style=for-the-badge&logo=apple&logoColor=A8483A" alt="pillow-heif"></a>
-  <a href="https://docs.pytest.org"><img src="https://img.shields.io/badge/pytest-DAD5FF?style=for-the-badge&logo=pytest&logoColor=5548C8" alt="pytest"></a>
-  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-FBD5E0?style=for-the-badge&logo=githubactions&logoColor=A03A5C" alt="GitHub Actions"></a>
+  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-CFFAF3?style=for-the-badge&logo=python&logoColor=3F9F8F" alt="Python"></a>
+  <a href="https://python-pillow.org"><img src="https://img.shields.io/badge/Pillow-F3D9E2?style=for-the-badge&logo=python&logoColor=731F3B" alt="Pillow"></a>
+  <a href="https://github.com/bigcat88/pillow_heif"><img src="https://img.shields.io/badge/pillow--heif-FFDDC9?style=for-the-badge&logo=apple&logoColor=A8623A" alt="pillow-heif"></a>
+  <a href="https://docs.pytest.org"><img src="https://img.shields.io/badge/pytest-D5FFF8?style=for-the-badge&logo=pytest&logoColor=48C8B3" alt="pytest"></a>
+  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-FBE3D5?style=for-the-badge&logo=githubactions&logoColor=A05F3A" alt="GitHub Actions"></a>
 </p>
 
 <a name="quick-start"></a>
@@ -196,8 +196,8 @@ JPG, PNG, BMP, WEBP, TIFF, GIF and HEIC/HEIF (through `pillow-heif`). Unreadable
 <p align="center"><a href="https://www.linkedin.com/in/noya-adivi/"><img src="docs/readme/footer-en.svg" width="100%" alt="Built by Noya Adivi"></a></p>
 
 <p align="center">
-  <a href="https://github.com/NoyaAdivi/photo-twins"><img src="https://img.shields.io/badge/Open_project-FFD5C9?style=for-the-badge&logo=github&logoColor=A8483A" alt="Open project"></a>
-  <a href="https://www.linkedin.com/in/noya-adivi/"><img src="https://img.shields.io/badge/LinkedIn-DAD5FF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzU1NDhDOCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn"></a>
-  <a href="https://noyaadivi.github.io/noya-website"><img src="https://img.shields.io/badge/Portfolio-D9F3E7?style=for-the-badge&logo=githubpages&logoColor=1F7350" alt="Portfolio"></a>
-  <a href="https://github.com/NoyaAdivi"><img src="https://img.shields.io/badge/More_projects-FBD5E0?style=for-the-badge&logo=github&logoColor=A03A5C" alt="More projects"></a>
+  <a href="https://github.com/NoyaAdivi/photo-twins"><img src="https://img.shields.io/badge/Open_project-FFDDC9?style=for-the-badge&logo=github&logoColor=A8623A" alt="Open project"></a>
+  <a href="https://www.linkedin.com/in/noya-adivi/"><img src="https://img.shields.io/badge/LinkedIn-D5FFF8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzU1NDhDOCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn"></a>
+  <a href="https://noyaadivi.github.io/noya-website"><img src="https://img.shields.io/badge/Portfolio-F3D9E2?style=for-the-badge&logo=githubpages&logoColor=731F3B" alt="Portfolio"></a>
+  <a href="https://github.com/NoyaAdivi"><img src="https://img.shields.io/badge/More_projects-FBE3D5?style=for-the-badge&logo=github&logoColor=A05F3A" alt="More projects"></a>
 </p>
